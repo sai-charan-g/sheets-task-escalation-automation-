@@ -1,0 +1,5 @@
+Task_ID,Task_Name,Assigned_To,Employee_Email,Frequency_Days,Working_Days_Only,Cutoff_Hour,Escalation_Hours,Proof_Type,Next_Due_Date,Manager_Email,Leadership_Email,Active
+TSK-01,Daily Operations Update,Employee A,employee.a@example.com,1,TRUE,18,18,WhatsApp Update Confirmation,2026-12-01,manager@example.com,leadership@example.com,TRUE
+TSK-02,Portal Task A,Employee B,employee.b@example.com,7,FALSE,18,18,Ticket ID,2026-12-01,manager@example.com,leadership@example.com,TRUE
+TSK-03,Portal Task B,Employee C,employee.c@example.com,15,FALSE,18,18,Ticket ID,2026-12-01,manager@example.com,leadership@example.com,TRUE
+TSK-04,Portal Task C,Employee D,employee.d@example.com,30,FALSE,18,18,Ticket ID,2026-12-01,manager@example.com,leadership@example.com,TRUE
